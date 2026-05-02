@@ -1,2 +1,14 @@
-# Auto detect text files and perform LF normalization
+# 1. Force consistent line endings (Handle Windows vs Mac/Linux differences)
 * text=auto
+
+# 2. Ensure specific file types always use LF (Linux-style) line endings
+*.py text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# 3. Mark data and model files as binary (Prevents Git from trying to "fix" or diff them)
+*.pkl binary
+*.joblib binary
+*.png binary
+*.jpg binary

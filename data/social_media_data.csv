@@ -1,0 +1,13 @@
+text,sentiment
+"I absolutely love the new features on this app! Super smooth.","positive"
+"The customer service was terrible. I waited for hours.","negative"
+"It's an okay product, does the job but nothing fancy.","neutral"
+"Worst experience ever. The app keeps crashing on startup.","negative"
+"Highly recommend this to everyone! Best purchase of the year.","positive"
+"The delivery was a bit late, but the food was great.","positive"
+"I don't have much of an opinion, it's just a standard service.","neutral"
+"Total waste of money. Do not buy this!","negative"
+"Amazing interface and very user-friendly. Great job!","positive"
+"The update is fine, but I preferred the old layout.","neutral"
+"I'm so frustrated with the constant lag. Please fix this.","negative"
+"Absolutely brilliant! Exceeded all my expectations.","positive"
