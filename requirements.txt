@@ -6,7 +6,6 @@ numpy
 scikit-learn
 joblib
 nltk
-re
 
 # Visualization & Dashboard
 streamlit
